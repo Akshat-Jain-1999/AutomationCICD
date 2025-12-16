@@ -17,6 +17,7 @@ public class StandAloneTest {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
+		//adding comment for demo
 		WebDriverManager.chromedriver().setup();
 		
 		WebDriver driver = new ChromeDriver();
